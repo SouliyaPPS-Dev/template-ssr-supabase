@@ -1,0 +1,113 @@
+{
+  "app": {
+    "name": "template-ssr-supabase",
+    "tagline": "Your trusted partner in finding the perfect property"
+  },
+  "home": {
+    "kicker": "template-ssr-supabase",
+    "title": "Find your perfect property",
+    "subtitle": "Discover premium land and houses across the region. Your dream property is just a click away.",
+    "aboutBtn": "About Us",
+    "contactBtn": "Contact Us",
+    "features": {
+      "verified": {
+        "title": "Verified Listings",
+        "desc": "All properties are verified and authenticated for your peace of mind."
+      },
+      "support": {
+        "title": "Expert Support",
+        "desc": "Our team of experts is ready to guide you through every step."
+      },
+      "search": {
+        "title": "Fast Search",
+        "desc": "Find properties quickly with our advanced search and filtering."
+      },
+      "quality": {
+        "title": "Premium Quality",
+        "desc": "Access the finest land and houses in prime locations."
+      }
+    },
+    "quickStart": {
+      "kicker": "Get Started",
+      "item1": "Browse our extensive collection of properties.",
+      "item2": "Filter by location, price, and property type.",
+      "item3": "Contact us to schedule a viewing or make an inquiry."
+    }
+  },
+  "about": {
+    "kicker": "About",
+    "title": "Your trusted property partner",
+    "description": "template-ssr-supabase connects buyers and sellers with premium properties. We provide a seamless platform for finding your dream land or house with verified listings and expert guidance."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "properties": "Properties",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "createAccount": "Create Account",
+    "welcomeBack": "Welcome Back",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "phone": "Phone Number",
+    "username": "Username",
+    "name": "Full Name",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "orContinueWith": "Or continue with",
+    "google": "Google",
+    "loginSuccess": "Login successful!",
+    "registerSuccess": "Registration successful!",
+    "loginError": "Failed to login. Please check your credentials.",
+    "registerError": "Failed to register",
+    "googleError": "Failed to login with Google.",
+    "login": "Login",
+    "register": "Register"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close",
+    "open": "Open",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  },
+  "footer": {
+    "description": "Your trusted partner in finding the perfect property. We connect buyers and sellers with premium land and houses across the region.",
+    "copyright": "© {{year}} template-ssr-supabase. All rights reserved."
+  },
+  "errors": {
+    "notFound": "Page Not Found",
+    "notFoundDesc": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go Back Home",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "passwordMismatch": "Passwords do not match",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be at most {{max}} characters"
+  }
+}
